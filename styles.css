@@ -1,0 +1,127 @@
+:root{
+    --p : 40%;
+}
+body{
+    font-family: 'Poppins';
+    font-weight: 500;
+    background-color: rgb(22, 22, 83);
+    color: white;
+    margin: 0;
+}
+
+h1{
+    text-align: center;
+    background-color: rgb(73, 124, 196);
+    margin: 0;
+    margin-bottom: 50px;
+    padding: 10px;
+}
+
+.container{
+    margin: auto;
+    border : 2px solid white;
+    border-radius: 8px;
+    min-height: 10vh;
+    padding: 30px;
+    padding-top: 10px;
+    width: fit-content;
+    max-width: 400px;
+    background-color: rgb(53, 139, 168);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#username{
+    background-color: rgb(42, 36, 36);
+    border: 1px solid rgb(228, 220, 220);
+    border-radius: 4px;
+    padding: 5px;
+    color: white;
+    font-weight: 600;
+}
+
+#search{
+    background-color: rgb(42, 36, 36);
+    border: 1px solid rgb(228, 220, 220);
+    border-radius: 4px;
+    padding: 5px;
+    color: white;
+    font-weight: 600;
+}
+
+#search:hover{
+    cursor: pointer;
+    background-color: red;
+}
+
+.input-field{
+    margin: 10px;
+}
+
+#search-circle {
+    display: none;
+    width: 20px;
+    height: 20px;
+    border: 6px solid #ccc;
+    border-top: 6px solid #4caf50; 
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+#picharts{
+    display: none;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.circle{
+    height: 100px;
+    width: 100px;
+    border: 2px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: x-small;
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+}
+
+.c1{
+    background: conic-gradient(#4caf50 var(--p), #013a16 0);
+}
+
+.c2{
+    background: conic-gradient(#c0ba23 var(--p), #747709 0);
+}
+
+.c3{
+    background: conic-gradient(#d02424 var(--p), #730202 0);
+}
+
+#cards-container{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.card{
+    background-color: rgb(69, 44, 109);
+    border: 1px solid #987bda;
+    padding: 10px;
+    border-radius: 10px;
+}
+
